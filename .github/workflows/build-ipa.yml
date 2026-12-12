@@ -21,7 +21,8 @@ jobs:
             -configuration Release \
             -destination 'generic/platform=iOS' \
             -derivedDataPath build \
-            OTHER_SWIFT_FLAGS="-Xfrontend -solver-expression-time-threshold=30" \
+            SWIFT_OPTIMIZATION_LEVEL="-Onone" \
+            OTHER_SWIFT_FLAGS="-Xfrontend -solver-expression-time-threshold=300 -Xfrontend -solver-scope-threshold=1000000" \
             DEVELOPMENT_TEAM="" \
             PROVISIONING_PROFILE_SPECIFIER="" \
             CODE_SIGN_STYLE="Manual" \
